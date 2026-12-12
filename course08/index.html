@@ -1,23 +1,23 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
     <head>
         <meta charset="utf-8">
-        <meta name="description" content="성 밖에 남은 시간, 숭인동을 걷다 | 완재의 서울걷기 종로구 제8코스">
+        <meta name="description" content="18.6km의 성곽길, 걸어서 만나는 서울의 역사 | 완재의 서울걷기 특별기획">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
         <meta property="og:type" content="website">
-        <meta property="og:title" content="완재의 서울걷기 | 종로구 제8코스">
-        <meta property="og:description" content="성 밖에 남은 시간, 숭인동을 걷다">
-        <meta property="og:url" content="https://wanjae-walk.github.io/wanjae-jongno/course08/">
-        <meta property="og:image" content="https://wanjae-walk.github.io/wanjae-jongno/leaflet/jongno_course08_cover.png">
-        <meta property="og:image:secure_url" content="https://wanjae-walk.github.io/wanjae-jongno/leaflet/jongno_course08_cover.png">
+        <meta property="og:title" content="완재의 서울걷기 | 한양도성 순성길">
+        <meta property="og:description" content="18.6km의 성곽길, 걸어서 만나는 서울의 역사">
+        <meta property="og:url" content="https://wanjae-walk.github.io/wanjae-seoulwalk/special/hanyangdoseong/">
+        <meta property="og:image" content="https://wanjae-walk.github.io/wanjae-seoulwalk/special/leaflet/hanyangdoseong_cover.png">
+        <meta property="og:image:secure_url" content="https://wanjae-walk.github.io/wanjae-seoulwalk/special/leaflet/hanyangdoseong_cover.png">
         <meta property="og:image:type" content="image/png">
-        <meta name="twitter:image" content="https://wanjae-walk.github.io/wanjae-jongno/leaflet/jongno_course08_cover.png">
+        <meta name="twitter:image" content="https://wanjae-walk.github.io/wanjae-seoulwalk/special/leaflet/hanyangdoseong_cover.png">
         <meta name="twitter:card" content="summary_large_image">
         <meta property="og:site_name" content="완재의 서울걷기">
         <meta property="og:locale" content="ko_KR">
-        <meta name="twitter:title" content="완재의 서울걷기 | 종로구 제8코스">
-        <meta name="twitter:description" content="성 밖에 남은 시간, 숭인동을 걷다">
+        <meta name="twitter:title" content="완재의 서울걷기 | 한양도성 순성길">
+        <meta name="twitter:description" content="18.6km의 성곽길, 걸어서 만나는 서울의 역사">
         <meta name="mobile-web-app-capable" content="yes">
         <meta name="apple-mobile-web-app-capable" content="yes">
         <link rel="stylesheet" href="css/leaflet.css">
@@ -155,7 +155,8 @@ html,body{width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#
 @media (prefers-reduced-motion: reduce){
     .gps-person-pulse{animation:none}
 }
-/* ===== GPS first-screen guidance v9: single SVG outline ===== */
+
+/* ===== GPS first-screen guidance final: single SVG outline ===== */
 .gps-first-hint{
     position:fixed;right:18px;bottom:94px;z-index:10021;
     box-sizing:border-box;max-width:calc(100vw - 36px);
@@ -193,13 +194,12 @@ html,body{width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#
 .intro-browser button svg{width:25px;height:25px;flex:none}
 .intro-browser #introChromeResult{margin:8px 0 0;color:#555;font-size:12px}
 </style>
-        <title>완재의 서울걷기 | 종로구 제8코스 · 숭인동</title>
+        <title>완재의 서울걷기 | 한양도성 순성길</title>
     </head>
     <body>
 
         <div class="map-nav">
-            <a href="https://wanjae-walk.github.io/wanjae-seoulwalk/jongno/index.html">← 종로구 코스 목록</a>
-            <a href="https://wanjae-walk.github.io/wanjae-seoulwalk/index.html">⌂ 서울 25개 자치구</a>
+                        <a href="../../index.html">⌂ 서울걷기 전체 목록</a>
             <a href="https://blog.naver.com/kedistar" target="_blank" rel="noopener noreferrer">🚶 완재의 서울걷기 블로그</a>
         </div>
 
@@ -213,9 +213,7 @@ html,body{width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#
         <path d="M16 2.5v4.2M16 25.3v4.2M2.5 16h4.2M25.3 16h4.2" stroke="#58b9ff" stroke-width="2.3" stroke-linecap="round"/>
     </svg>
 </button>
-<div id="gpsStatus" class="gps-status" role="status" aria-live="polite"></div>
 <div id="gpsFirstHint" class="gps-first-hint" role="status" hidden><svg class="gps-hint-outline" aria-hidden="true"><path fill="#153451" stroke="#426786" stroke-width="3" stroke-linejoin="round"/></svg>아래 버튼을 눌러<br><span class="gps-hint-emphasis">현재 위치를 확인한 후</span><br>이용하세요.</div>
-
 <div id="gpsHelp" class="gps-help" hidden role="dialog" aria-modal="true" aria-labelledby="gpsHelpTitle">
  <div class="gps-help-card">
   <h2 id="gpsHelpTitle">GPS 연결 안내</h2>
@@ -228,7 +226,7 @@ html,body{width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#
   <button id="gpsHelpClose" class="gps-help-close" type="button">닫기</button>
  </div>
 </div>
-
+<div id="gpsStatus" class="gps-status" role="status" aria-live="polite"></div>
 
         <div id="introOverlay" class="intro-overlay" role="dialog" aria-modal="true" aria-labelledby="introTitle">
             <div class="intro-card">
@@ -241,10 +239,10 @@ html,body{width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#
                     표시된 길을 따라 걷다가 자신만의 좋은 골목을 발견해 보셔도 좋습니다.
                 </p>
                 <p class="intro-emphasis">길은 어디로든 통합니다.</p>
-                <p class="intro-complete-date">코스 완성 · 2026. 12. 10.</p>
+                <p class="intro-complete-date">코스 완성 · 2026. 12. 04.</p>
                 <div class="intro-resources">
-                    <a href="../leaflet/jongno_course08_leaflet.pdf" target="_blank" rel="noopener noreferrer">📄 안내 리플릿</a>
-                    <a href="../maps/jongno_course08_map_A4.pdf" target="_blank" rel="noopener noreferrer">🗺️ 탐방지도</a>
+                    <a href="../leaflet/hanyangdoseong_leaflet.pdf" target="_blank" rel="noopener noreferrer">📄 안내 리플릿</a>
+                    <a href="../leaflet/hanyangdoseong_map.pdf" target="_blank" rel="noopener noreferrer">🗺️ 탐방지도</a>
                 </div>
                 
                 <div id="introBrowser" class="intro-browser" hidden>
@@ -278,25 +276,16 @@ html,body{width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#
         <script src="data/Course__3.js"></script>
         <script src="data/Course__4.js"></script>
         <script src="data/Course__5.js"></script>
-        <script src="data/_6.js"></script>
         <script>
         var map = L.map('map', {
             zoomControl:false, maxZoom:28, minZoom:1
-        }).fitBounds([[37.570101572819205, 127.01209393278617], [37.58193092428922, 127.02003170175799]]);
+        }).fitBounds([[37.53860909886344,126.90817614846466],[37.61092611895038,127.06922760979374]]);
         var hash = new L.Hash(map);
         map.attributionControl.setPrefix('<a href="https://github.com/qgis2web/qgis2web" target="_blank">qgis2web</a> &middot; <a href="https://leafletjs.com" title="A JS library for interactive maps">Leaflet</a> &middot; <a href="https://qgis.org">QGIS</a>');
         var autolinker = new Autolinker({truncate: {length: 30, location: 'smart'}});
         function safeText(v){return(v===null||v===undefined||String(v).toUpperCase()==='NULL')?'':String(v);}
         function photoSrc(v){if(!v)return '';var x=String(v).replace(/\\/g,'/').trim();return 'images/'+x.split('/').pop();}
-        
-function galleryHtml(p){
- var photos=['PHOTO','PHOTO_2','PHOTO_3'].map(function(k){return safeText(p[k])?photoSrc(p[k]):'';}).filter(Boolean);
- if(!photos.length)return '';
- var urls=photos.map(function(x){return encodeURI(x).replace(/'/g,'%27');});
- return '<div class="wg-gallery" data-photos="'+urls.join('|')+'" data-index="0"><img class="wg-photo" tabindex="0" role="button" alt="사진 확대" src="'+urls[0]+'">'+(urls.length>1?'<div class="wg-nav"><button type="button" data-step="-1">‹</button><span>1 / '+urls.length+'</span><button type="button" data-step="1">›</button></div>':'')+'<div class="wg-hint">터치/클릭하면 사진을 확대해서 볼 수 있습니다.</div></div>';
-}
-
-function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.replace(/"/g,'&quot;'):'';}
+        function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.replace(/"/g,'&quot;'):'';}
         // remove popup's row if "visible-with-data"
         function removeEmptyRowsFromPopupContent(content, feature) {
          var tempDiv = document.createElement('div');
@@ -381,7 +370,7 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
         // Use only in accordance with https://operations.osmfoundation.org/policies/tiles/.
         var layer_OpenStreetMap_0 = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
             pane: 'pane_OpenStreetMap_0',
-            opacity: 0.65,
+            opacity: 0.75,
             referrerPolicy: 'strict-origin-when-cross-origin',
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>',
             minZoom: 1,
@@ -492,30 +481,92 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Course__2_0() {
-            return {
+        function style_Course__2_0(feature) {
+            switch(String(feature.properties['COURSE_NO'])) {
+                case '1':
+                    return {
                 pane: 'pane_Course__2',
                 opacity: 1,
-                color: 'rgba(0,128,0,1.0)',
+                color: 'rgba(22,128,60,1.0)',
                 dashArray: '',
                 lineCap: 'round',
                 lineJoin: 'round',
-                weight: 7.0,
+                weight: 5.0,
                 fillOpacity: 0,
                 interactive: false,
             }
-        }
-        function style_Course__2_1() {
-            return {
+                    break;
+                case '2':
+                    return {
                 pane: 'pane_Course__2',
                 opacity: 1,
-                color: 'rgba(0,128,0,1.0)',
+                color: 'rgba(196,61,61,1.0)',
                 dashArray: '',
                 lineCap: 'round',
                 lineJoin: 'round',
-                weight: 8.0,
+                weight: 5.0,
                 fillOpacity: 0,
                 interactive: false,
+            }
+                    break;
+                case '3':
+                case '3.0':
+                    return {
+                pane: 'pane_Course__2',
+                opacity: 1,
+                color: 'rgba(121,82,163,1.0)',
+                dashArray: '',
+                lineCap: 'round',
+                lineJoin: 'round',
+                weight: 5.0,
+                fillOpacity: 0,
+                interactive: false,
+            }
+                    break;
+            }
+        }
+        function style_Course__2_1(feature) {
+            switch(String(feature.properties['COURSE_NO'])) {
+                case '1':
+                    return {
+                pane: 'pane_Course__2',
+                opacity: 1,
+                color: 'rgba(22,128,60,1.0)',
+                dashArray: '',
+                lineCap: 'round',
+                lineJoin: 'round',
+                weight: 5.0,
+                fillOpacity: 0,
+                interactive: false,
+            }
+                    break;
+                case '2':
+                    return {
+                pane: 'pane_Course__2',
+                opacity: 1,
+                color: 'rgba(196,61,61,1.0)',
+                dashArray: '',
+                lineCap: 'round',
+                lineJoin: 'round',
+                weight: 5.0,
+                fillOpacity: 0,
+                interactive: false,
+            }
+                    break;
+                case '3':
+                case '3.0':
+                    return {
+                pane: 'pane_Course__2',
+                opacity: 1,
+                color: 'rgba(121,82,163,1.0)',
+                dashArray: '',
+                lineCap: 'round',
+                lineJoin: 'round',
+                weight: 5.0,
+                fillOpacity: 0,
+                interactive: false,
+            }
+                    break;
             }
         }
         map.createPane('pane_Course__2');
@@ -534,12 +585,12 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
         map.addLayer(layer_Course__2);
         function pop_Course__3(feature, layer) {
             var photo=photoSrc(feature.properties['PHOTO']);
-            var photoHtml=galleryHtml(feature.properties);
+            var photoHtml=photo?'<div style="margin-bottom:10px;"><img class="wg-photo-trigger" tabindex="0" role="button" aria-label="사진 확대" src="'+photo+'" style="width:100%;max-width:100%;height:auto;object-fit:contain;border-radius:8px;margin:0 0 10px 0;box-shadow:0 2px 6px rgba(0,0,0,.2);display:block;box-sizing:border-box;" onerror="this.style.display=\'none\'"></div>':'';
             var popupContent =
                 '<div style="font-family:\'맑은 고딕\',sans-serif;width:260px;max-width:calc(100vw - 110px);box-sizing:border-box;">' +
                     photoHtml +
                     '<div style="font-size:17px;font-weight:bold;color:#9a6500;margin-bottom:9px;padding-bottom:7px;border-bottom:1px solid #ead58a;">'+(safeText(feature.properties['NAME'])||'이동 안내')+'</div>' +
-                    '<div style="font-size:14px;line-height:1.65;color:#222;overflow-wrap:anywhere;white-space:normal;">'+safeText(feature.properties['DESCRIPTION'])+'</div>' +
+                    '<div style="font-size:14px;line-height:1.65;color:#222;overflow-wrap:anywhere;white-space:pre-line;">'+safeText(feature.properties['DESCRIPTION']).replace(/\s*(하절기|동절기)\s*(?=\()/g, '\n$1').replace(/(하절기|동절기)(\s*\([^)]*\)\s*:)\s*/g, '$1$2 ')+'</div>' +
                 '</div>';
             layer.bindPopup(popupContent,{maxHeight:420,maxWidth:320,minWidth:220,keepInView:true,autoPan:true});
         }
@@ -547,7 +598,7 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
         function style_Course__3_0() {
             return {
                 pane: 'pane_Course__3',
-                radius: 6.0,
+                radius: 5.0,
                 opacity: 1,
                 color: 'rgba(0,0,0,1.0)',
                 dashArray: '',
@@ -582,7 +633,7 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
         map.addLayer(layer_Course__3);
         function pop_Course__4(feature, layer) {
             var photo=photoSrc(feature.properties['PHOTO']);
-            var photoHtml=galleryHtml(feature.properties);
+            var photoHtml=photo?'<div style="margin-bottom:10px;"><img class="wg-photo-trigger" tabindex="0" role="button" aria-label="사진 확대" src="'+photo+'" style="width:100%;max-width:100%;height:auto;object-fit:contain;border-radius:8px;margin:0 0 10px 0;box-shadow:0 2px 6px rgba(0,0,0,.2);display:block;box-sizing:border-box;" onerror="this.style.display=\'none\'"></div>':'';
             var url=safeUrl(feature.properties['URL']);
             var urlHtml=url?'<div style="margin-top:12px;padding-top:10px;border-top:1px solid #e2e2e2;"><a href="'+url+'" target="_blank" rel="noopener noreferrer" style="color:#174a7e;font-size:14px;font-weight:bold;text-decoration:none;">🔗 관련 링크</a></div>':'';
             var popupContent =
@@ -598,17 +649,12 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
         function style_Course__4_0() {
             return {
                 pane: 'pane_Course__4',
-                shape: 'diamond',
-                radius: 6.0,
-                opacity: 1,
-                color: 'rgba(60,60,60,1.0)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 1.0,
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(90,90,90,1.0)',
+        rotationAngle: 0.0,
+        rotationOrigin: 'center center',
+        icon: L.icon({
+            iconUrl: 'markers/Course__4.svg',
+            iconSize: [19.0, 19.0]
+        }),
                 interactive: true,
             }
         }
@@ -627,7 +673,7 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
                     feature: feature,
                     variables: {}
                 };
-                return L.shapeMarker(latlng, style_Course__4_0(feature));
+                return L.marker(latlng, style_Course__4_0(feature));
             },
         });
         bounds_group.addLayer(layer_Course__4);
@@ -635,23 +681,12 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
         function pop_Course__5(feature, layer) {
             var url=safeUrl(feature.properties['URL']);
             var photo=photoSrc(feature.properties['PHOTO']);
-            var photoHtml=galleryHtml(feature.properties);
+            var photoHtml=photo?'<div style="margin-bottom:10px;"><img class="wg-photo-trigger" tabindex="0" role="button" aria-label="사진 확대" src="'+photo+'" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;" onerror="this.style.display=\'none\'"></div>':'';
             var nextPoi=safeText(feature.properties['NEXT_POI']).trim(), nextDist=safeText(feature.properties['NEXT_DIST']).trim(), nextTime=safeText(feature.properties['NEXT_TIME']).trim(), nextGuide=safeText(feature.properties['NEXT_GUIDE']).trim();
-            // Course 5: route segments are the authoritative source for next-stop details.
-            if(String(feature.properties['POI_TYPE']||'').toUpperCase()==='MAIN'){
-                var seg=json_Course__2.features.find(function(f){return safeText(f.properties['START_PT']).trim()===safeText(feature.properties['NAME']).trim();});
-                if(seg){
-                    var p=seg.properties;
-                    if(nextPoi!==safeText(p.END_PT).trim()) nextGuide=safeText(p.DESCRIPTION).trim();
-                    nextPoi=safeText(p.END_PT).trim();
-                    nextDist=p.DIST_KM==null?'':Number(p.DIST_KM).toFixed(2)+' km';
-                    nextTime=p.WALK_TIME==null?'':(Number(p.WALK_TIME)===0?'1분 미만':'약 '+p.WALK_TIME+'분');
-                }else if(safeText(feature.properties['NAME']).trim()==='동묘앞역 5번 출구') nextPoi='코스 종료';
-            }
             var nextHtml='';
             var poiName=(safeText(feature.properties['WEB_LABEL'])||safeText(feature.properties['NAME'])).trim();
             if(nextPoi==='코스 종료') {
-                nextHtml='<div class="finish-box">🏁 종로구 제8코스 종료</div>';
+                nextHtml='<div class="finish-box">🏁 한양도성 순성길 종료</div>';
             }
             else if(nextPoi){
                 var meta=[nextDist,nextTime].filter(Boolean).join(' · ');
@@ -699,6 +734,39 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
                 interactive: true,
             };
                 }
+                else if (exp_Course__5rule2_eval_expression(context)) {
+                  return {
+                pane: 'pane_Course__5',
+                shape: 'square',
+                radius: 6.2,
+                opacity: 1,
+                color: 'rgba(220,100,0,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 3.0,
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(255,255,255,1.0)',
+                interactive: true,
+            };
+                }
+                else if (exp_Course__5rule3_eval_expression(context)) {
+                  return {
+                pane: 'pane_Course__5',
+                radius: 6.2,
+                opacity: 1,
+                color: 'rgba(23,68,220,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 3.0,
+                fill: true,
+                fillOpacity: 1,
+                fillColor: 'rgba(255,255,255,1.0)',
+                interactive: true,
+            };
+                }
             else {
                 return {fill: false, stroke: false};
             }
@@ -714,81 +782,21 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
             pane: 'pane_Course__5',
             onEachFeature: pop_Course__5,
             pointToLayer: function (feature, latlng) {
-                var poiType=String(feature.properties['POI_TYPE']||'').toUpperCase();
-                if(poiType==='RECOMMEND'){
-                    return L.marker(latlng,{icon:L.divIcon({
-                        className:'recommend-star-icon',
-                        html:'<span class="star" style="display:block;width:22px;height:22px;line-height:22px;text-align:center;font-size:22px;color:#fff34d;-webkit-text-stroke:2px #228b22;text-shadow:-1px -1px 0 #228b22,1px -1px 0 #228b22,-1px 1px 0 #228b22,1px 1px 0 #228b22;">★</span>',
-                        iconSize:[22,22],iconAnchor:[11,11],popupAnchor:[0,-11]
-                    })});
+                var context = {
+                    feature: feature,
+                    variables: {}
+                };
+                var style = style_Course__5_0(feature);
+                if(exp_Course__5rule0_eval_expression(context)) return L.circleMarker(latlng, style);
+                if(exp_Course__5rule1_eval_expression(context)) return L.marker(latlng, {pane:'pane_Course__5',icon:L.divIcon({className:'recommend-star-icon',html:'<svg width="23" height="23" viewBox="0 0 24 24"><polygon points="12,1 15,8 23,9 17,15 19,23 12,19 5,23 7,15 1,9 9,8" fill="#ffff50" stroke="#226644" stroke-width="1.5"/></svg>',iconSize:[23,23],iconAnchor:[11.5,11.5]})});
+                if(String(feature.properties['POI_TYPE'] || '').trim().toUpperCase() === 'GATE' || exp_Course__5rule3_eval_expression(context)) {
+                    return L.marker(latlng, {pane:'pane_Course__5',icon:L.divIcon({className:'recommend-star-icon',html:'<svg width="19" height="19" viewBox="0 0 20 20"><polygon points="10,2 18,8 15,18 5,18 2,8" fill="white" stroke="#1744dc" stroke-width="3" stroke-linejoin="round"/></svg>',iconSize:[19,19],iconAnchor:[9.5,9.5]})});
                 }
-                return L.circleMarker(latlng,{
-                    pane:'pane_Course__5',
-                    radius:6.6,opacity:1,color:'rgba(34,139,34,1.0)',
-                    weight:3,fill:true,fillOpacity:1,
-                    fillColor:'rgba(255,255,255,1.0)',interactive:true
-                });
+                return L.shapeMarker(latlng, style);
             },
         });
         bounds_group.addLayer(layer_Course__5);
         map.addLayer(layer_Course__5);
-        function pop__6(feature, layer) {
-            var popupContent = '<table>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['fid'] !== null ? autolinker.link(String(feature.properties['fid']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['EMD_CD'] !== null ? autolinker.link(String(feature.properties['EMD_CD']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['COL_ADM_SE'] !== null ? autolinker.link(String(feature.properties['COL_ADM_SE']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['EMD_NM'] !== null ? autolinker.link(String(feature.properties['EMD_NM']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['SGG_OID'] !== null ? autolinker.link(String(feature.properties['SGG_OID']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                    <tr>\
-                        <td colspan="2">' + (feature.properties['SIG_CD'] !== null ? autolinker.link(String(feature.properties['SIG_CD']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
-                    </tr>\
-                </table>';
-            var content = removeEmptyRowsFromPopupContent(popupContent, feature);
-			layer.on('popupopen', function(e) {
-				addClassToPopupIfMedia(content, e.popup);
-			});
-			layer.bindPopup(content, { maxHeight: 400 });
-        }
-
-        function style__6_0() {
-            return {
-                pane: 'pane__6',
-                opacity: 1,
-                color: 'rgba(110,110,110,1.0)',
-                dashArray: '',
-                lineCap: 'butt',
-                lineJoin: 'miter',
-                weight: 2.0, 
-                fill: true,
-                fillOpacity: 1,
-                fillColor: 'rgba(145,82,45,0.0)',
-                interactive: false,
-            }
-        }
-        map.createPane('pane__6');
-        map.getPane('pane__6').style.zIndex = 401;
-        map.getPane('pane__6').style['mix-blend-mode'] = 'normal';
-        var layer__6 = new L.geoJson(json__6, {
-            attribution: '',
-            interactive: false,
-            dataVar: 'json__6',
-            layerName: 'layer__6',
-            pane: 'pane__6',
-            onEachFeature: pop__6,
-            style: style__6_0,
-        });
-        bounds_group.addLayer(layer__6);
-        map.addLayer(layer__6);
         setBounds();
         var i = 0;
         layer_Course__4.eachLayer(function(layer) {
@@ -796,7 +804,7 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAME'] !== null?String('<div style="color: #464646; font-size: 8pt; font-weight: bold; font-family: \'맑은 고딕\', sans-serif;">' + layer.feature.properties['NAME']) + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Course__4'});
+            layer.bindTooltip((layer.feature.properties['NAME'] !== null?String('<div style="color: #c2185b; font-size: 7pt; font-weight: bold; font-family: \'맑은 고딕\', sans-serif;">' + layer.feature.properties['NAME']) + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Course__4'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -805,39 +813,29 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
         });
         var i = 0;
         layer_Course__5.eachLayer(function(layer) {
-            var context = {
-                feature: layer.feature,
-                variables: {}
-            };
-            layer.bindTooltip((layer.feature.properties['WEB_LABEL'] !== null?String('<div style="color: #0046a0; font-size: 9pt; font-weight: bold; font-family: \'맑은 고딕\', sans-serif;">' + layer.feature.properties['WEB_LABEL']) + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_Course__5'});
-            labels.push(layer);
-            totalMarkers += 1;
-              layer.added = true;
-              addLabel(layer, i);
-              i++;
+            var p = layer.feature.properties;
+            var type = String(p.POI_TYPE || '').trim().toUpperCase();
+            var context = {feature:layer.feature,variables:{}};
+            var isStamp = exp_Course__5rule2_eval_expression(context);
+            var isRecommend = exp_Course__5rule1_eval_expression(context);
+            if(type !== 'MAIN' && type !== 'GATE' && !isStamp && !isRecommend) return;
+            var label = safeText(p.WEB_LABEL) || safeText(p.NAME);
+            if(!label) return;
+            var color = isStamp ? '#dc6400' : isRecommend ? '#8036a3' : type === 'MAIN' ? '#0046a0' : '#694629';
+            var div = document.createElement('div');
+            div.style.cssText = 'color:'+color+';font-size:9pt;font-weight:bold;font-family:맑은 고딕,sans-serif;text-shadow:1px 1px white,-1px -1px white,1px -1px white,-1px 1px white';
+            div.textContent = label;
+            layer.bindTooltip(div, {permanent:true,offset:[0,-16],className:'css_Course__5'});
         });
-        var i = 0;
-        layer__6.eachLayer(function(layer) {
-            var context = {
-                feature: layer.feature,
-                variables: {}
-            };
-            layer.bindTooltip((layer.feature.properties['EMD_NM'] !== null?String('<div style="color: #69466e; font-size: 7pt; font-weight: bold; font-family: \'맑은 고딕\', sans-serif;">' + layer.feature.properties['EMD_NM']) + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__6'});
-            labels.push(layer);
-            totalMarkers += 1;
-              layer.added = true;
-              addLabel(layer, i);
-              i++;
-        });
-        resetLabels([layer_Course__4,layer_Course__5,layer__6]);
+        resetLabels([layer_Course__4]);
         map.on("zoomend", function(){
-            resetLabels([layer_Course__4,layer_Course__5,layer__6]);
+            resetLabels([layer_Course__4]);
         });
         map.on("layeradd", function(){
-            resetLabels([layer_Course__4,layer_Course__5,layer__6]);
+            resetLabels([layer_Course__4]);
         });
         map.on("layerremove", function(){
-            resetLabels([layer_Course__4,layer_Course__5,layer__6]);
+            resetLabels([layer_Course__4]);
         });
         </script>
 <script>
@@ -846,7 +844,7 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
     var closeBtn=document.getElementById('introClose');
     var confirmBtn=document.getElementById('introConfirm');
     var dontShow=document.getElementById('introDontShow');
-    var storageKey='wanjaeJongnoCourse08IntroHiddenDate';
+    var storageKey='wanjaeHanyangdoseongIntroHiddenDate';
     var todayKey=new Date().toISOString().slice(0,10);
     try{
         var arrival=new URL(window.location.href);
@@ -940,7 +938,6 @@ var url=document.querySelector('meta[property="og:url"]').content;
         if(watchId!==null){navigator.geolocation.clearWatch(watchId);watchId=null;}
         btn.classList.remove('is-active');
     }
-
 
     function showStatus(msg, ms){
         status.textContent = msg;
@@ -1173,9 +1170,29 @@ var url=document.querySelector('meta[property="og:url"]').content;
     showWhenReady();
 })();
 </script>
-    <style>.wg-photo{width:100%;height:auto;max-height:190px;object-fit:contain;border-radius:8px;cursor:zoom-in;display:block}.wg-nav{display:flex;align-items:center;justify-content:center;gap:18px}.wg-nav button{font-size:22px;padding:0 12px}.wg-hint{font-size:11px;color:#666;text-align:center;margin:5px 0 10px}#wg-modal{position:fixed;inset:0;z-index:99999;background:#000e;display:none;align-items:center;justify-content:center;overflow:hidden;touch-action:none}#wg-modal img{max-width:95vw;max-height:85vh;object-fit:contain;cursor:grab;touch-action:none}#wg-close{position:absolute;top:12px;right:12px;z-index:1;font-size:28px}#wg-zoom{position:absolute;bottom:16px;z-index:1;display:flex;gap:12px}#wg-zoom button{font-size:22px;padding:6px 16px}</style>
+<style>.wg-photo-trigger{cursor:zoom-in}#wg-modal{position:fixed;inset:0;z-index:99999;background:#000e;display:none;align-items:center;justify-content:center;overflow:hidden;touch-action:none}#wg-modal img{max-width:95vw;max-height:85vh;object-fit:contain;cursor:grab;touch-action:none}#wg-close{position:absolute;top:12px;right:12px;z-index:1;font-size:28px}#wg-zoom{position:absolute;bottom:16px;z-index:1;display:flex;gap:12px}#wg-zoom button{font-size:22px;padding:6px 16px}</style>
 <div id="wg-modal" role="dialog" aria-label="사진 확대"><button id="wg-close" aria-label="닫기">×</button><img alt="확대 사진"><div id="wg-zoom"><button data-z="-1">−</button><button data-z="1">＋</button></div></div>
-<script>(function(){var m=document.getElementById('wg-modal'),im=m.querySelector('img'),z=1,x=0,y=0,drag=null,points=new Map(),pinch=null;function draw(){im.style.transform='translate('+x+'px,'+y+'px) scale('+z+')'}function zoom(d){z=Math.max(1,Math.min(5,z+d));if(z===1)x=y=0;draw()}function close(){points.clear();drag=null;pinch=null;m.style.display='none';im.removeAttribute('src')}function open(src){z=1;x=y=0;draw();im.src=src;m.style.display='flex';document.getElementById('wg-close').focus()}document.addEventListener('click',function(e){var t=e.target,g=t.closest('.wg-gallery');if(g){if(t.matches('.wg-photo'))open(t.src);if(t.dataset.step){var a=g.dataset.photos.split('|'),i=(Number(g.dataset.index)+Number(t.dataset.step)+a.length)%a.length;g.dataset.index=i;g.querySelector('img').src=a[i];g.querySelector('.wg-nav span').textContent=(i+1)+' / '+a.length;}}if(t.id==='wg-close'||(t===m&&e.detail===0))close();if(t.dataset.z)zoom(Number(t.dataset.z)*.5)});document.addEventListener('keydown',function(e){if(e.key==='Escape')close();if(e.key==='Enter'&&e.target.matches('.wg-photo'))open(e.target.src)});m.addEventListener('wheel',function(e){e.preventDefault();zoom(e.deltaY<0?.25:-.25)},{passive:false});im.draggable=false;
+<script>(function(){var m=document.getElementById('wg-modal'),im=m.querySelector('img'),z=1,x=0,y=0,drag=null,points=new Map(),pinch=null;function draw(){im.style.transform='translate('+x+'px,'+y+'px) scale('+z+')'}function zoom(d){z=Math.max(1,Math.min(5,z+d));if(z===1)x=y=0;draw()}function close(){points.clear();drag=null;pinch=null;m.style.display='none';im.removeAttribute('src')}function open(src){z=1;x=y=0;draw();im.src=src;m.style.display='flex';document.getElementById('wg-close').focus()}document.addEventListener('click', function(e) {
+    if (e.target.matches('.wg-photo-trigger')) {
+        open(e.target.currentSrc || e.target.src);
+    }
+}, true);
+m.addEventListener('click', function(e) {
+    if (e.target.id === 'wg-close') close();
+    if (e.target.dataset.z) zoom(Number(e.target.dataset.z) * .5);
+});
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && m.style.display === 'flex') {
+        e.stopPropagation();
+        close();
+    }
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('.wg-photo-trigger')) {
+        e.preventDefault();
+        e.stopPropagation();
+        open(e.target.currentSrc || e.target.src);
+    }
+}, true);
+m.addEventListener('wheel',function(e){e.preventDefault();zoom(e.deltaY<0?.25:-.25)},{passive:false});im.draggable=false;
 function pair(){var a=Array.from(points.values());return {d:Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y),x:(a[0].x+a[1].x)/2,y:(a[0].y+a[1].y)/2};}
 function rebase(){drag=null;pinch=null;if(points.size===2){var p=pair(),r=m.getBoundingClientRect();pinch={d:Math.max(1,p.d),z:z,x:x,y:y,cx:p.x-r.left-r.width/2,cy:p.y-r.top-r.height/2};}else if(points.size===1){var p=Array.from(points.values())[0];drag=[p.x-x,p.y-y];}}
 m.addEventListener('pointerdown',function(e){if(e.target.closest('button')||points.size>=2||(e.pointerType==='mouse'&&e.button!==0))return;if(e.target!==im&&points.size===0){if(e.target===m)close();return;} e.preventDefault();points.set(e.pointerId,{x:e.clientX,y:e.clientY});m.setPointerCapture(e.pointerId);rebase();});
