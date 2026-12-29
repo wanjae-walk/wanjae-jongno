@@ -863,7 +863,7 @@ function safeUrl(v){var x=safeText(v).trim();return /^https?:\/\//i.test(x)?x.re
         cancelHelpTimer();
         showStatus(msg,3000);
         var token=attempt;
-        helpTimer=setTimeout(function(){if(token===attempt){status.classList.remove('show');openHelp(msg);}},8000);
+        helpTimer=setTimeout(function(){if(token===attempt){status.classList.remove('show');openHelp(msg);}},3000);
     }
     function closeHelp(){help.hidden=true;btn.focus();}
     function openHelp(msg){
